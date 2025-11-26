@@ -1,0 +1,337 @@
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe.config
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+E:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+H:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+E:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+D:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+D:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe.config
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+F:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe.config
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+F:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+G:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe.config
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+G:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+I:\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+I:\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\libSkiaSharp.dylib
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\x86\libSkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\x64\libSkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\arm64\libSkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\x64\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\arm\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\arm64\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\musl-x64\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\MaterialSkin.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\SkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Buffers.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Memory.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Numerics.Vectors.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Resources.Extensions.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Encodings.Web.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Json.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.ValueTuple.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\SkiaSharp.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\SkiaSharp.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Buffers.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Memory.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Numerics.Vectors.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Resources.Extensions.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Encodings.Web.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Json.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.ValueTuple.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\libSkiaSharp.dylib
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\x86\libSkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\x64\libSkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\arm64\libSkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\x64\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\arm\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\arm64\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\musl-x64\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.exe
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Presentacion.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\BarcodeStandard.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\MaterialSkin.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\SkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Buffers.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Memory.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Numerics.Vectors.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Resources.Extensions.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Encodings.Web.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Json.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.ValueTuple.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Zen.Barcode.Core.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Negocio.dll.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\SkiaSharp.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\SkiaSharp.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Buffers.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Drawing.Common.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Memory.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Numerics.Vectors.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Resources.Extensions.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Encodings.Web.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Text.Json.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\System.ValueTuple.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Datos.dll.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\bin\Debug\Sistema.Entidades.dll.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.AssemblyReference.cache
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmArticulo.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmCategoria.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngreso.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngresoo.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmLogin.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmClientes.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmProveedores.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmRol.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmSesiones.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmUsuario.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVenta.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_ClienteVenta.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmVista_Proveedor.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.frmPrincipal.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Properties.Resources.resources
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.GenerateResource.cache
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.csproj.CoreCompileInputs.cache
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema..85659DAB.Up2Date
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.exe
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Presentacion\obj\Debug\Sistema.Presentacion.Formularios.frmIngresoo.resources

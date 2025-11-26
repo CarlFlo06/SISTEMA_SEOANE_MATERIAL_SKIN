@@ -1,0 +1,490 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|h:\\sistema seoane noche materialskin\\sistema seoane noche\\sistema.presentacion\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|h:\\sistema seoane noche materialskin\\sistema seoane noche\\sistema.presentacion\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingresoo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingresoo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingresoo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingresoo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingresoo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingresoo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingreso.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingreso.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmingreso.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmingreso.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmproveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmproveedores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DF8908-8C61-4B99-9625-025269BB8BDB}|Sistema.Datos\\Sistema.Datos.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DF8908-8C61-4B99-9625-025269BB8BDB}|Sistema.Datos\\Sistema.Datos.csproj|solutionrelative:sistema.datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmsesiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmsesiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30E91F4-5EC3-473F-906A-ECDFF78820E2}|Sistema.Negocio\\Sistema.Negocio.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.negocio\\nrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30E91F4-5EC3-473F-906A-ECDFF78820E2}|Sistema.Negocio\\Sistema.Negocio.csproj|solutionrelative:sistema.negocio\\nrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30E91F4-5EC3-473F-906A-ECDFF78820E2}|Sistema.Negocio\\Sistema.Negocio.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.negocio\\nsesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30E91F4-5EC3-473F-906A-ECDFF78820E2}|Sistema.Negocio\\Sistema.Negocio.csproj|solutionrelative:sistema.negocio\\nsesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0B74D63-71D0-4CDC-BC68-34D1A66FAC73}|Sistema.Entidades\\Sistema.Entidades.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.entidades\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0B74D63-71D0-4CDC-BC68-34D1A66FAC73}|Sistema.Entidades\\Sistema.Entidades.csproj|solutionrelative:sistema.entidades\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DF8908-8C61-4B99-9625-025269BB8BDB}|Sistema.Datos\\Sistema.Datos.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.datos\\darticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DF8908-8C61-4B99-9625-025269BB8BDB}|Sistema.Datos\\Sistema.Datos.csproj|solutionrelative:sistema.datos\\darticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmvista_proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmvista_proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmvista_clienteventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmvista_clienteventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\sistema.presentacion\\formularios\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57FA023F-24A0-4A36-9BFA-F5AC200FF70F}|Sistema.Presentacion\\Sistema.Presentacion.csproj|solutionrelative:sistema.presentacion\\formularios\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPrincipal.Designer.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\frmPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\frmPrincipal.Designer.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\frmPrincipal.Designer.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\frmPrincipal.Designer.cs",
+              "ViewState": "AgIAAK4BAAAAAAAAAAAjwLoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:33:04.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\frmPrincipal.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\frmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\frmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:50:07.311Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmPrincipal.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\frmPrincipal.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\frmPrincipal.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\frmPrincipal.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:50:11.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmIngresoo.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngresoo.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngresoo.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngresoo.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngresoo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:34:42.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmIngreso.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngreso.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngreso.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:15:09.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmIngreso.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngreso.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngreso.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAYBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:22:04.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmLogin.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:56:59.382Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmLogin.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmLogin.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmLogin.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:57:05.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmIngresoo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngresoo.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngresoo.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngresoo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngresoo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:31:22.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmClientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmClientes.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmClientes.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmClientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmClientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:51:44.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmIngresoo.Designer.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngresoo.Designer.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngresoo.Designer.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngresoo.Designer.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngresoo.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:26:09.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmIngreso.Designer.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.Designer.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngreso.Designer.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.Designer.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngreso.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:26:20.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmIngreso.resx",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.resx",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmIngreso.resx",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmIngreso.resx",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmIngreso.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-25T18:27:25.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmProveedores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmProveedores.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmProveedores.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmProveedores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmProveedores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:15:34.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmVenta.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVenta.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmVenta.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVenta.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:05:39.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Datos\\Conexion.cs",
+              "RelativeDocumentMoniker": "Sistema.Datos\\Conexion.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Datos\\Conexion.cs",
+              "RelativeToolTip": "Sistema.Datos\\Conexion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:13:37.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVenta.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmVenta.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:03:14.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmSesiones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmSesiones.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmSesiones.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmSesiones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmSesiones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:16:03.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmUsuario.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmUsuario.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:16:13.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmArticulo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmArticulo.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmArticulo.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmArticulo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmArticulo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:10:36.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmArticulo.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmArticulo.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmArticulo.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmArticulo.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmArticulo.cs",
+              "ViewState": "AgIAAHYCAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:24:41.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DArticulo.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Datos\\DArticulo.cs",
+              "RelativeDocumentMoniker": "Sistema.Datos\\DArticulo.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Datos\\DArticulo.cs",
+              "RelativeToolTip": "Sistema.Datos\\DArticulo.cs",
+              "ViewState": "AgIAAAEBAAAAAAAAAAAAwB8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:08:26.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Entidades\\Persona.cs",
+              "RelativeDocumentMoniker": "Sistema.Entidades\\Persona.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Entidades\\Persona.cs",
+              "RelativeToolTip": "Sistema.Entidades\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:10:15.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NRol.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Negocio\\NRol.cs",
+              "RelativeDocumentMoniker": "Sistema.Negocio\\NRol.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Negocio\\NRol.cs",
+              "RelativeToolTip": "Sistema.Negocio\\NRol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:14:16.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmRol.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmRol.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmRol.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmRol.cs",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmRol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:26:03.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NSesion.cs",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Negocio\\NSesion.cs",
+              "RelativeDocumentMoniker": "Sistema.Negocio\\NSesion.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Negocio\\NSesion.cs",
+              "RelativeToolTip": "Sistema.Negocio\\NSesion.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:14:19.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmRol.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmRol.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmRol.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmRol.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmRol.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:15:45.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmVista_Proveedor.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVista_Proveedor.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmVista_Proveedor.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVista_Proveedor.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmVista_Proveedor.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:16:52.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frmVista_ClienteVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVista_ClienteVenta.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmVista_ClienteVenta.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmVista_ClienteVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmVista_ClienteVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:16:41.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "frmCategoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmCategoria.cs",
+              "RelativeDocumentMoniker": "Sistema.Presentacion\\Formularios\\frmCategoria.cs",
+              "ToolTip": "H:\\SISTEMA SEOANE NOCHE MATERIALSKIN\\Sistema Seoane Noche\\Sistema.Presentacion\\Formularios\\frmCategoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Sistema.Presentacion\\Formularios\\frmCategoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:51:29.677Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

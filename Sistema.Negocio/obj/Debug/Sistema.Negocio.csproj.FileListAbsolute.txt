@@ -1,0 +1,177 @@
+G:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+G:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+G:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+G:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+G:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+G:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+G:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+G:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+G:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+G:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+G:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+G:\TRABAJOS PROGRAMCIÓN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+E:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+E:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+E:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+E:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+E:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+E:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+E:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+E:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+E:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+E:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+E:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+H:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+H:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+H:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+H:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+H:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+H:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+H:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+H:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+H:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+H:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+H:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+D:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+D:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+D:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+D:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+D:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+D:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+D:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+D:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+D:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+D:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+D:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+F:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+F:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+F:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+F:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+F:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+F:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+F:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+F:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+F:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+F:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+F:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+I:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+I:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+I:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+I:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+I:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+I:\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+I:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+I:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+I:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+I:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+I:\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\libSkiaSharp.dylib
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\x86\libSkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\x64\libSkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\arm64\libSkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\x64\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\arm\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\arm64\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\musl-x64\libSkiaSharp.so
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\SkiaSharp.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Buffers.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Drawing.Common.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Memory.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Numerics.Vectors.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Resources.Extensions.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Encodings.Web.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Json.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Threading.Tasks.Extensions.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.ValueTuple.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll.config
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\SkiaSharp.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\SkiaSharp.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Buffers.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Drawing.Common.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Drawing.Common.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Memory.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Numerics.Vectors.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Resources.Extensions.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Encodings.Web.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Json.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Threading.Tasks.Extensions.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.ValueTuple.xml
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\MaterialSkin.dll
+F:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\BarcodeStandard.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\libSkiaSharp.dylib
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\x86\libSkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\x64\libSkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\arm64\libSkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\x64\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\arm\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\arm64\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\musl-x64\libSkiaSharp.so
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Negocio.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\BarcodeStandard.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\MaterialSkin.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\SkiaSharp.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Buffers.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Drawing.Common.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Memory.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Numerics.Vectors.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Resources.Extensions.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Encodings.Web.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Json.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Threading.Tasks.Extensions.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.ValueTuple.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Datos.dll.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Sistema.Entidades.dll.config
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\SkiaSharp.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\SkiaSharp.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Buffers.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Drawing.Common.pdb
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Drawing.Common.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Memory.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Numerics.Vectors.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Resources.Extensions.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Encodings.Web.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Text.Json.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.Threading.Tasks.Extensions.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\bin\Debug\System.ValueTuple.xml
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.AssemblyReference.cache
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.csproj.CoreCompileInputs.cache
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema..0C9D8B9E.Up2Date
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.dll
+H:\SISTEMA SEOANE NOCHE MATERIALSKIN\Sistema Seoane Noche\Sistema.Negocio\obj\Debug\Sistema.Negocio.pdb
